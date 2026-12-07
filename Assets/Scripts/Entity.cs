@@ -12,8 +12,8 @@ public class Entity : MonoBehaviour
     private int score;
     public int Score { get => score; set => score = value; }
 
-    [SerializeField] private AudioClip hitSound;
-    private AudioSource audioSource;
+    [SerializeField] protected AudioClip hitSound;
+    protected AudioSource audioSource;
 
     public void Init(int newHealth)
     {
