@@ -465,9 +465,9 @@ MonoBehaviour:
   meteor: {fileID: 3460142382616958488, guid: 481592821a26f3844b6702b6be5afafb, type: 3}
   bulletSpawnCount: 10
   bulletSpreadArea: {x: 2, y: 1, z: 0}
-  meteorSpawnCount: 10
+  meteorSpawnCount: 1
   meteorSpreadArea: {x: 10, y: 3, z: 10}
-  holdToStressTest: 1
+  holdToStressTest: 0
   <BulletTimer>k__BackingField: 0
   <BulletWaitTime>k__BackingField: 0
   <MeteoriteTimer>k__BackingField: 0
@@ -627,8 +627,8 @@ MonoBehaviour:
   enemyPrefab: {fileID: 1173939206805413032, guid: 73c9b7aa6f2eb5e498ef5e5d1226143e, type: 3}
   spawnPoints:
   - {fileID: 544777187}
-  minSpawnTime: 0
-  maxSpawnTime: 1
+  minSpawnTime: 0.1
+  maxSpawnTime: 0.1
   maxEnemies: 10000
 --- !u!4 &544777187
 Transform:
@@ -911,7 +911,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3767193802511317317, guid: d8de23b33cf14274f8c51c416449eda7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6.46
+      value: 3.73
       objectReference: {fileID: 0}
     - target: {fileID: 3767193802511317317, guid: d8de23b33cf14274f8c51c416449eda7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1484,8 +1484,8 @@ MonoBehaviour:
   enemyPrefab: {fileID: 4950819303911163772, guid: a711d305267b7c94983995238e0d562e, type: 3}
   spawnPoints:
   - {fileID: 1066380011}
-  minSpawnTime: 0
-  maxSpawnTime: 0
+  minSpawnTime: 0.1
+  maxSpawnTime: 0.1
   maxEnemies: 10000
 --- !u!1 &1226425268
 GameObject:
@@ -1598,8 +1598,8 @@ MonoBehaviour:
   enemyPrefab: {fileID: 1173939206805413032, guid: 73c9b7aa6f2eb5e498ef5e5d1226143e, type: 3}
   spawnPoints:
   - {fileID: 1250521760}
-  minSpawnTime: 0
-  maxSpawnTime: 1
+  minSpawnTime: 0.1
+  maxSpawnTime: 0.1
   maxEnemies: 10000
 --- !u!4 &1250521760
 Transform:
@@ -1665,8 +1665,8 @@ MonoBehaviour:
   enemyPrefab: {fileID: 4950819303911163772, guid: a711d305267b7c94983995238e0d562e, type: 3}
   spawnPoints:
   - {fileID: 1251506456}
-  minSpawnTime: 0
-  maxSpawnTime: 0
+  minSpawnTime: 0.1
+  maxSpawnTime: 0.1
   maxEnemies: 10000
 --- !u!1 &1529033186
 GameObject:
@@ -1961,8 +1961,8 @@ MonoBehaviour:
   enemyPrefab: {fileID: 4950819303911163772, guid: a711d305267b7c94983995238e0d562e, type: 3}
   spawnPoints:
   - {fileID: 1873868229}
-  minSpawnTime: 0
-  maxSpawnTime: 0
+  minSpawnTime: 0.1
+  maxSpawnTime: 0.1
   maxEnemies: 10000
 --- !u!1 &1960314921
 GameObject:
@@ -2027,8 +2027,8 @@ MonoBehaviour:
   enemyPrefab: {fileID: 1173939206805413032, guid: 73c9b7aa6f2eb5e498ef5e5d1226143e, type: 3}
   spawnPoints:
   - {fileID: 1997917040}
-  minSpawnTime: 0
-  maxSpawnTime: 1
+  minSpawnTime: 0.1
+  maxSpawnTime: 0.1
   maxEnemies: 10000
 --- !u!4 &1997917040
 Transform:
