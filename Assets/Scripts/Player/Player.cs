@@ -37,6 +37,8 @@ public class Player : Entity, ShootAble
     [Tooltip("เปิดเพื่อให้กดคลิกค้างแล้วยิงรัวตาม Timer ได้ (ไม่ต้องกดย้ำทีละคลิก)")]
     [SerializeField] private bool holdToStressTest = true;
 
+    public bool HoldTostressTest { get { return holdToStressTest; } set { holdToStressTest = value; } }
+
     private int currentHealth;
     private int maxHealth = 100;
 
