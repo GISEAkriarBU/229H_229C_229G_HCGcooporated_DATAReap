@@ -24,6 +24,8 @@ public class Player : Entity, ShootAble
     private GameObject meteor;
     public GameObject Meteor { get { return meteor; } set { meteor = value; } }
 
+    public bool HoldTostressTest { get { return holdToStressTest; }  set { holdToStressTest = value; } }
+
     [Header("Stress Test / Mass Spawn Settings")]
     [Tooltip("จำนวน Laser ที่จะเสกต่อการยิง 1 ครั้ง")]
     [SerializeField] private int bulletSpawnCount = 1;
@@ -224,4 +226,7 @@ public class Player : Entity, ShootAble
             Debug.LogError("Animator is missing on Player!");
         }
     }
+
+   // public void EnableStresstest(bool  stresttest ) 
+   // { holdToStressTest == stresttest; } //
 }
